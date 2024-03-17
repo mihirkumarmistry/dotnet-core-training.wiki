@@ -1,4 +1,4 @@
-# Index
+## Index
 1. [Introduction To ASP.NET Core APIs](#1-introduction-to-aspnet-core-apis)
 2. [Data Annotations & Validations](#2-data-annotations--validations)
 3. [Entity Framework](#3-entity-framework)
